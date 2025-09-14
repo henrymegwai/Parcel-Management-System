@@ -1,7 +1,5 @@
-# Technical Assessment
-
 ## Short Description
-As an employee of a parcel delivery company, you are tasked with designing a system to automate the handling of incoming parcels at the distribution center. This system must categorize parcels for processing by various departments, according to their weight and value. Given the dynamic nature of the business, the system should be adaptable to future changes, such as the potential addition or removal of departments.
+Design a system to automate the handling of incoming parcels at the distribution center. This system must categorize parcels for processing by various departments according to their weight and value. Given the dynamic nature of the business, the system should be adaptable to future changes, such as the potential addition or removal of departments.
 
 
 ## Features
@@ -13,7 +11,7 @@ The system should follow these current business rules for parcel distribution:
 - Parcels weighing over 10 kg are directed to the "Heavy" department.
 
 ### Feature 2: High-Value Parcel Processing
-Any parcel valued over €1,000 must receive approval from the "Insurance" department prior to processing by the relevant weight-based department.
+Any parcel valued over €1,000 must receive approval from the "Insurance" department before processing by the relevant weight-based department.
 
 ### Feature 3 (Optional): Software Productization
 In response to business opportunities, there is an option to package the software for sale under a license subscription model. This would require the business rules to be customizable to accommodate the needs of different customers.
@@ -34,7 +32,7 @@ You will be expected to:
 ##
 
 
-> ## What I Implemented:
+> ## Implementation:
 
 ### **Core Requirements**
 
