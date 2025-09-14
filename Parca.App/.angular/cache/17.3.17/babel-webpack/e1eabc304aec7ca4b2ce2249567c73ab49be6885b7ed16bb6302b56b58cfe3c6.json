@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const environment = {\n  production: true,\n  apiUrl: 'https://your-api-domain.com' // Production API URL\n};","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

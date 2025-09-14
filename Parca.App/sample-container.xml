@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<container id="CONT123456" shippingDate="2024-01-15">
+  <parcel id="1">
+    <recipientName>John Doe</recipientName>
+    <address>123 Main St, Anytown, USA</address>
+    <weight>2.5</weight>
+    <value>150.00</value>
+  </parcel>
+  <parcel id="2">
+    <recipientName>Jane Smith</recipientName>
+    <address>456 Oak Ave, Somewhere, USA</address>
+    <weight>8.2</weight>
+    <value>1250.00</value>
+  </parcel>
+  <parcel id="3">
+    <recipientName>Bob Johnson</recipientName>
+    <address>789 Pine St, Elsewhere, USA</address>
+    <weight>15.7</weight>
+    <value>3500.00</value>
+  </parcel>
+  <parcel id="4">
+    <recipientName>Alice Brown</recipientName>
+    <address>321 Elm Dr, Nowhere, USA</address>
+    <weight>1.8</weight>
+    <value>75.00</value>
+  </parcel>
+  <parcel id="5">
+    <recipientName>Charlie Wilson</recipientName>
+    <address>654 Maple Ln, Anyplace, USA</address>
+    <weight>25.3</weight>
+    <value>5000.00</value>
+  </parcel>
+</container>

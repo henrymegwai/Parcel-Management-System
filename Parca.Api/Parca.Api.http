@@ -1,0 +1,66 @@
+### Process Container with XML Content
+POST {{baseUrl}}/api/ParcelProcessing/process-container
+Content-Type: application/json
+
+{
+  "xmlContent": "<?xml version=\"1.0\"?><Container xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><Id>68465468</Id><ShippingDate>2016-07-22T00:00:00+02:00</ShippingDate><parcels><Parcel><Receipient><Name>Vinny Gankema</Name><Address><Street>Marijkestraat</Street><HouseNumber>28</HouseNumber><PostalCode>4744AT</PostalCode><City>Bosschenhoofd</City></Address></Receipient><Weight>0.02</Weight><Value>0.0</Value></Parcel><Parcel><Receipient><Name>Soner Colen</Name><Address><Street>Meester Willemstraat</Street><HouseNumber>111</HouseNumber><PostalCode>3036MN</PostalCode><City>Rotterdam</City></Address></Receipient><Weight>2.0</Weight><Value>0.0</Value></Parcel><Parcel><Receipient><Name>Ricardus Proper</Name><Address><Street>Nieuwstraat</Street><HouseNumber>115</HouseNumber><PostalCode>4724BE</PostalCode><City>Wouw</City></Address></Receipient><Weight>100.0</Weight><Value>2000.0</Value></Parcel></parcels></Container>"
+}
+
+### Get All Processing Rules
+GET {{baseUrl}}/api/ParcelProcessing/processing-rules
+
+### Get Specific Processing Rule
+GET {{baseUrl}}/api/ParcelProcessing/processing-rules/Default
+
+### Department Management Endpoints
+
+### Get All Departments
+GET {{baseUrl}}/api/Department
+
+### Get Department by ID
+GET {{baseUrl}}/api/Department/1
+
+### Get Department by Name
+GET {{baseUrl}}/api/Department/byname/Mail
+
+### Get Active Departments
+GET {{baseUrl}}/api/Department/active
+
+### Get Departments by Processing Rule
+GET {{baseUrl}}/api/Department/byprocessingrule/1
+
+### Create New Department
+POST {{baseUrl}}/api/Department
+Content-Type: application/json
+
+{
+  "name": "Express",
+  "minWeight": 0,
+  "maxWeight": 2,
+  "processingRuleId": 1,
+  "isActive": true
+}
+
+### Update Department
+PUT {{baseUrl}}/api/Department/1
+Content-Type: application/json
+
+{
+  "name": "Mail Updated",
+  "minWeight": 0,
+  "maxWeight": 1.5,
+  "processingRuleId": 1,
+  "isActive": true
+}
+
+### Activate Department
+PATCH {{baseUrl}}/api/Department/1/activate
+
+### Deactivate Department
+PATCH {{baseUrl}}/api/Department/1/deactivate
+
+### Delete Department
+DELETE {{baseUrl}}/api/Department/1
+
+### Variables
+@baseUrl = https://localhost:7001
