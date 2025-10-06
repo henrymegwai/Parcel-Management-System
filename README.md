@@ -1,10 +1,16 @@
 ## Short Description
-Design a system to automate the handling of incoming parcels at the distribution center. This system must categorize parcels for processing by various departments according to their weight and value. Given the dynamic nature of the business, the system should be adaptable to future changes, such as the potential addition or removal of departments.
+Design a system to automate the handling of incoming parcels at the package distribution center. This system must categorize parcels for processing by various departments according to their weight and value.
+
+
+<img width="1279" height="706" alt="image" src="https://github.com/user-attachments/assets/68c8b11b-8a4f-4d1e-bafc-c1654e8894ae" />
+
+<img width="1388" height="897" alt="image" src="https://github.com/user-attachments/assets/0a16d75a-1a20-492f-8878-1b9a9bc06ca6" />
+<img width="1466" height="752" alt="image" src="https://github.com/user-attachments/assets/ebe3eb33-7a2e-40f4-885f-4580c1cef42d" />
 
 
 ## Features
 
-### Feature 1: Departmental Handling Based on Weight
+### Feature 1: Departmental Handling Based on Parcel Objects
 The system should follow these current business rules for parcel distribution:
 - Parcels weighing up to 1 kg are directed to the "Mail" department.
 - Parcels weighing up to 10 kg are directed to the "Regular" department.
@@ -12,25 +18,6 @@ The system should follow these current business rules for parcel distribution:
 
 ### Feature 2: High-Value Parcel Processing
 Any parcel valued over €1,000 must receive approval from the "Insurance" department before processing by the relevant weight-based department.
-
-### Feature 3 (Optional): Software Productization
-In response to business opportunities, there is an option to package the software for sale under a license subscription model. This would require the business rules to be customizable to accommodate the needs of different customers.
-
-## Exercise
-Your tasks include:
-- Parsing the XML file named `Container_68465468.xml`.
-- Developing a functional application using a programming language and frameworks of your choice (subject to agreement).
-- Writing unit tests to ensure reliability.
-- Creating a presentation that may include a UI or console application demonstration.
-
-## During the Technical Interview
-You will be expected to:
-- Demonstrate the application's functionality.
-- Explain how the system can be adapted to add or remove departments, showcasing its flexibility.
-
-
-##
-
 
 > ## Implementation:
 
@@ -81,7 +68,6 @@ You will be expected to:
 |---------------------------------|-----------------------|-----------------------------------------------------|
 | **Customizable business rules** |  **IMPLEMENTED**     | Full ProcessingRule and Department CRUD APIs        |
 | **Different customer needs**    |  **IMPLEMENTED**     | Multiple processing rules with different thresholds |
-| **License subscription model**  | ❌ **NOT IMPLEMENTED** | No licensing system found                           |
 
 ---
 
@@ -231,28 +217,6 @@ Parca.App/
 -  Consistent styling system
 -  Professional navigation
 
-### Quick Start
-
-#### Windows:
-```cmd
-cd Parca.App
-setup.bat
-```
-
-#### Linux/Mac:
-```bash
-cd Parca.App
-chmod +x setup.sh
-./setup.sh
-```
-
-#### Manual Setup:
-```bash
-cd Parca.App
-npm install
-npm start
-```
-
 The application will be available at: **http://localhost:4200**
 
 ## 🔗 API Configuration
@@ -273,8 +237,6 @@ npm run start:dev     # Development with dev config
 
 
 > ## Conclusion
-
-**The implementation significantly EXCEEDS the original requirements** by providing:
 
 1. **Production-ready enterprise application** instead of a simple console app
 2. **Full database persistence** with Entity Framework migrations
